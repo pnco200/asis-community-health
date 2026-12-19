@@ -1,0 +1,29 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.log
+
+# Survey exports, database dumps and uploaded reports
+*.csv
+!/examples/surveys/households.csv
+!/examples/surveys/people.csv
+*.sql
+*.rar
+*.zip
+public_docs/
+private_docs/
+/data/
+
+# Local workspaces
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+.DS_Store
+Thumbs.db

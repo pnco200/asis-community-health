@@ -1,0 +1,9 @@
+ec5_branch_owner_uuid,Consulta,Cobertura,Edad,Transporte
+H01,Si,Publica,18-39,Colectivo
+H01,Si,Obra social,40-59,A pie
+H01,No,Publica,18-39,A pie
+H02,Si,Publica,60+,Colectivo
+H02,Si,Prepaga,40-59,Auto
+H02,No,Obra social,18-39,Auto
+H03,Si,Publica,18-39,Colectivo
+H03,Si,Obra social,18-39,A pie

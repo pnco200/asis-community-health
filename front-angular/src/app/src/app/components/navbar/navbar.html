@@ -1,0 +1,33 @@
+<nav class="navbar">
+  <div class="menu-toggle" (click)="toggleMenu()">☰</div>
+  <ul [class.active]="menuActive" class="navbar-nav" id="navbarNav">
+    
+    <li class="nav-item"><a routerLink="/" class="nav-link">Home</a></li>
+        @if (hasRole('ADMINISTRADOR') || hasRole('PERSONAL_SALUD')){
+      <li class="nav-item"><a routerLink="/campanias" class="nav-link">Campañas</a></li>
+
+    }    
+
+    @if (hasRole('ADMINISTRADOR')) {
+      <li class="nav-item"><a routerLink="/jornadas" class="nav-link">Jornadas</a></li>
+      <li class="nav-item"><a routerLink="/encuestadores" class="nav-link">Encuestadores</a></li>
+      <li class="nav-item"><a routerLink="/barrios" class="nav-link">Barrios</a></li>
+      <li class="nav-item"><a routerLink="/zonas" class="nav-link">Zonas</a></li>
+      <li class="nav-item"><a routerLink="/users" class="nav-link">Usuarios</a></li>
+    }
+
+    @if (hasRole('PERSONAL_SALUD')){
+      <li class="nav-item"><a routerLink="/reportes/subir" class="nav-link">Subir Reporte</a></li>
+    }
+    @if (hasRole('ORGANIZACION_SOCIAL')){
+      <li class="nav-item"><a routerLink="/reportes/solicitar" class="nav-link">Reportes</a></li>
+    }
+    @if (!isLoggedIn) {
+      <li class="nav-item"><a routerLink="/login" class="nav-link">Iniciar Sesion</a></li>
+      <li class="nav-item"><a routerLink="/users/register" class="nav-link">Registrarse</a></li>
+    } @else {
+      <li class="nav-item"><a class="nav-link">{{ userEmail }}</a></li>
+      <li class="nav-item"><a (click)="logout()" class="nav-link">Cerrar Sesion</a></li>
+    }
+  </ul>
+</nav>

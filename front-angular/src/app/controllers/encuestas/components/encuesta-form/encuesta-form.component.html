@@ -1,0 +1,30 @@
+
+<div class="container mt-4">
+  <div class="card">
+    <div class="card-header bg-primary text-white">
+      <h2 class="mb-0">{{ isEditMode ? 'Edit' : 'Create' }} Encuesta</h2>
+    </div>
+    <div class="card-body">
+      <form [formGroup]="encuestaForm" (ngSubmit)="onSubmit()">
+        <div class="mb-3">
+          <label for="tipo" class="form-label">Tipo</label>
+          <select id="tipo" class="form-control" formControlName="tipo">
+            <option *ngFor="let tipo of tiposEncuesta" [value]="tipo">{{ tipo }}</option>
+          </select>
+        </div>
+        <div class="mb-3" *ngIf="encuestaForm.get('tipo')?.value !== 'PERSONA'">
+          <label for="campaniaId" class="form-label">Campaña ID</label>
+          <input type="number" id="campaniaId" class="form-control" formControlName="campaniaId">
+        </div>
+        <div class="mb-3" *ngIf="encuestaForm.get('tipo')?.value !== 'VIVIENDA'">
+          <label for="viviendaId" class="form-label">Vivienda ID</label>
+          <input type="number" id="viviendaId" class="form-control" formControlName="viviendaId">
+        </div>
+        <div class="d-flex justify-content-between">
+          <button type="submit" class="btn btn-success">{{ isEditMode ? 'Update' : 'Create' }}</button>
+          <button type="button" class="btn btn-secondary" [routerLink]="['/encuestas']">Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
