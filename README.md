@@ -41,6 +41,6 @@ The Spanish [user stories](docs/coursework/user-stories/), [wireframes](docs/cou
 
 ## Credits
 
-**Gastón Amantea and Nicolás Panico** · Group 10, Java y Aplicaciones Avanzadas sobre Internet, Universidad Nacional de La Plata, 2025.
+**Gastón Amantea and Nicolás Panico** · Java y Aplicaciones Avanzadas sobre Internet, Universidad Nacional de La Plata, 2025.
 
-Additional repository contributions by José Francisco Blanco, Diego Bellante and Jorge Rosso. Map data © OpenStreetMap contributors.
+
